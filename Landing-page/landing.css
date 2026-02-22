@@ -1,0 +1,673 @@
+header {
+  background-color: rgba(191, 193, 194, 0.041);
+  color: blue;
+  font-size: large;
+  font-weight: bolder;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans", Arial, sans-serif;
+  border: 1px solid rgba(191, 193, 194, 0.041);
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+
+h1 {
+  padding-left: 10px;
+}
+
+.text-container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.options {
+  display: flex;
+  list-style-type: none;
+  padding-right: 10px;
+}
+
+.home {
+  margin: 15px;
+}
+
+.home:hover {
+  color: blueviolet;
+  transition: all 0.5s ease;
+  cursor: pointer;
+}
+
+.about {
+  margin: 15px;
+}
+
+.about:hover {
+  color: blueviolet;
+  transition: all 0.5s ease;
+  cursor: pointer;
+}
+
+.features {
+  margin: 15px;
+}
+
+.features:hover {
+  color: blueviolet;
+  transition: all 0.5s ease;
+  cursor: pointer;
+}
+
+.contact {
+  margin: 15px;
+}
+
+.contact:hover {
+  color: blueviolet;
+  transition: all 0.5s ease;
+  cursor: pointer;
+}
+
+main {
+  background-color: rgba(191, 193, 194, 0.041);
+  border: 0px solid rgba(191, 193, 194, 0.041);
+  border-radius: 5px;
+  margin-top: 5px;
+}
+
+.container {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.tagline {
+  font-size: 4rem;
+  font-family:
+    "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+    Arial, sans-serif;
+  font-weight: bold;
+  margin-left: 50px;
+  margin-right: 50px;
+  justify-content: left;
+}
+
+.bio {
+  justify-content: left;
+  text-align: left;
+  width: 600px;
+}
+
+.bio2 {
+  margin-left: 50px;
+  margin-right: 50px;
+  padding-bottom: 20px;
+  font-family:"Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans", Arial, sans-serif;
+  font-weight: bold;
+  font-size: 1.5rem;
+  justify-content: center;
+  opacity: 0.6;
+}
+
+.buttons{
+  display: flex;
+  margin-left: 50px;
+  margin-bottom: 50px;
+}
+
+.get-started{
+  width: 100px;
+  margin-right: 15px;
+  padding: 10px;
+  border: 2px solid rgb(66, 108, 247);
+  border-radius: 10px;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-weight: bold;
+  background-color: rgb(66, 108, 247);
+  color: antiquewhite;
+}
+
+.get-started:hover{
+  background-color: rgba(66, 108, 247, 0.603);
+  border: 2px solid rgba(66, 108, 247, 0.603);
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.learn-more{
+  width: 100px;
+  margin-left: 15px;
+  border: 2px solid rgb(66, 108, 247);
+  color: rgb(66, 108, 247);
+  border-radius: 10px;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-weight: bold;
+}
+
+.learn-more:hover{
+  opacity: 75%;
+  border: 2px solid rgb(66, 108, 247);
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.image{
+  padding-right: 10px;
+}
+
+#image1{
+  max-width: 100%;
+  border: 5px solid rgba(255, 255, 255, 0);
+  border-radius: 50px;
+}
+
+.two{
+  width: 100%;
+  padding-top: 50px;
+}
+
+.core-feat{
+  text-align: center;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-weight: bolder;
+  font-size: 2.5rem;
+  padding-top: 50px;
+  padding-bottom: 25px;
+}
+
+.core{
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  padding-top: 25px;
+}
+
+#smart{
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  width: 250px;
+  padding: 50px;
+  margin: 10px;
+  border: 2px solid rgba(191, 193, 194, 0.041);
+  background-color: rgba(191, 193, 194, 0.041);
+  border-radius: 10px;
+  box-shadow: 0 1px 4px 0 rgba(0, 0, 0, 0.2), 0 2px 0px 0 rgba(0, 0, 0, 0.19);
+}
+
+#smart:hover{
+  transform: translateY(-10px);
+  transition: all 0.5s ease;
+}
+
+#bulb{
+  font-size: 3rem;
+}
+
+#fast{
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  width: 250px;
+  padding: 50px;
+  margin: 10px;
+  border: 2px solid rgba(191, 193, 194, 0.041);
+  border-radius: 10px;
+  background-color: rgba(191, 193, 194, 0.041);
+  box-shadow: 0 1px 4px 0 rgba(0, 0, 0, 0.2), 0 2px 0px 0 rgba(0, 0, 0, 0.19);
+}
+
+#fast:hover{
+  transform: translateY(-10px);
+  transition: all 0.5s ease;
+}
+
+#bolt{
+  font-size: 3rem;
+}
+
+
+#secure{
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  width: 250px;
+  padding: 50px;
+  margin: 10px;
+  border: 2px solid rgba(191, 193, 194, 0.041);
+  border-radius: 10px;
+  background-color: rgba(191, 193, 194, 0.041);
+  box-shadow: 0 1px 4px 0 rgba(0, 0, 0, 0.2), 0 2px 0px 0 rgba(0, 0, 0, 0.19);
+}
+
+#secure:hover{
+  transform: translateY(-10px);
+  transition: all 0.5s ease;
+}
+
+#lock{
+  font-size: 3rem;
+}
+
+.about-container {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-top: 50px;
+  padding-bottom: 100px;
+}
+
+.left-contain{
+  display: flex;
+  justify-content: left;
+  text-align: left;
+  width: 650px;
+  flex-direction: column;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+h2.about-techventure{
+  font-size: 2.5rem;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+}
+
+.bio3{
+  padding-bottom: 20px;
+  font-family:"Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans", Arial, sans-serif;
+  font-weight: bold;
+  font-size: 1.2rem;
+  justify-content: center;
+  opacity: 0.6;
+}
+
+.image2{
+  width: 350px;
+}
+
+#image2{
+  display: flex;
+  max-width: 100%;
+  border: 5px solid rgba(255, 255, 255, 0);
+  border-radius: 50px;
+}
+
+.stats{
+  display: flex;
+  justify-content: space-around;
+  padding-bottom: 30px;
+}
+
+h3{
+  color: rgb(66, 108, 247);
+  font-weight: bold;
+  font-size: 2rem;
+  justify-content: center;
+  text-align: center;
+  margin: 0;
+}
+
+h4{
+  color: rgb(66, 108, 247);
+  font-weight: bold;
+  font-size: 2rem;
+  justify-content: center;
+  text-align: center;
+  margin: 0;
+}
+
+.foot-contain{
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+}
+
+.foot-contain2{
+  display: flex;
+  width: 1200px;
+  justify-content: space-evenly;
+}
+
+
+
+.contact2{
+  display: flex;
+}
+
+.foot-tag{
+  display: flex;
+  text-align: left;
+  justify-content: left;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+#tagline2{
+  color: white;
+  font-weight: lighter;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-size: 0.8rem;
+}
+
+h5{
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-weight: bold;
+  font-size: 1.2rem;
+  margin: 15px;
+  padding-bottom: 10px;
+  color: rgb(255, 255, 255);
+}
+
+.quick-links{
+  width: 250px;
+  text-align: left;
+}
+
+#quick-links-footer{
+  margin-left: 0;
+}
+
+.footer-links{
+  list-style: none;
+  text-align: left;
+  font-size: 0.9rem;
+  color: white;
+}
+
+#home-foot:hover{
+  opacity: 70%;
+}
+
+#features-foot:hover{
+  opacity: 70%;
+}
+
+#about-foot:hover{
+  opacity: 70%;
+}
+
+.contact2{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+#footer-contact-head{
+  margin-left: 0;
+}
+
+.foot-contact{
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  align-items: flex-start;
+  color: white;
+  font-size: 0.9rem;
+  font-weight: 300;
+}
+
+hr{
+  width: 100%;
+  margin-top: 15px;
+  opacity: 25%;
+}
+
+footer {
+  background-color: rgba(23, 23, 49, 0.911);
+  text-align: center;
+  font-family:
+    "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+    Arial, sans-serif;
+  font-weight: bold;
+  font-size: x-small;
+  padding-top: 30px;
+  padding-left: 30px;
+  padding-right: 30px;
+  padding-bottom: 10px;
+  width: 95.2%;
+}
+
+@media screen and (min-width: 1920px) {
+  body {
+    background-color: rgb(255, 255, 255);
+  }
+  
+  .bio2{
+    max-width: 500px;
+  }
+}
+
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  body {
+    background-color: rgb(255, 255, 255);
+  }
+
+  h1 {
+    text-align: center;
+    justify-content: center;
+  }
+
+  h2.tagline{
+    font-size: 4rem;
+  }
+
+  .text-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .options {
+    list-style-type: none;
+    justify-content: center;
+  }
+
+  .container {
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .image {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .bio {
+    text-align: center;
+    justify-content: center;
+  }
+
+  .buttons{
+    text-align: center;
+    justify-content: center;
+    margin: 0px;
+    margin-bottom: 20px;
+  }
+  
+  .core{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+  }
+
+  #smart{
+    text-align: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    padding-bottom: 20px;
+  }
+
+  #fast{
+    text-align: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    padding-bottom: 20px;
+  }
+
+  #secure{
+    text-align: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    padding-bottom: 20px;
+  }
+
+  .about-container{
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .foot-tag{
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+  }
+
+  .foot-contain{
+    display: flex;
+    flex-direction: column;
+  }
+
+  .foot-contain2{
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+  }
+
+  .contact2{
+    width: 300px;
+  }
+
+  .footer{
+    position: fixed;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  body {
+    background-color: rgb(255, 255, 255);
+  }
+
+  h1 {
+    text-align: center;
+    justify-content: center;
+  }
+
+  h2.tagline{
+    font-size: 2rem;
+  }
+
+  .text-container {
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .options {
+    list-style-type: none;
+    justify-content: center;
+  }
+
+  .container {
+    flex-direction: column;
+  }
+
+  .tagline {
+    font-size: 3rem;
+    font-family:
+      "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+      Arial, sans-serif;
+    font-weight: bold;
+    margin-left: 50px;
+    margin-right: 50px;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .bio {
+    justify-content: center;
+    text-align: center;
+    width: 400px;
+  }
+
+  .image1 {
+    width: 50%;
+  }
+
+  .buttons{
+    text-align: center;
+    justify-content: center;
+    margin: 0px;
+    margin-bottom: 20px;
+  }
+  
+  .core{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 20px;
+  }
+
+  #smart{
+    text-align: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    padding-bottom: 20px;
+  }
+
+  #fast{
+    text-align: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    padding-bottom: 20px;
+  }
+
+  #secure{
+    text-align: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    padding-bottom: 20px;
+  }
+
+  .left-contain{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    box-sizing: border-box;
+    width: 350px;
+  }
+
+  .about-container{
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .bio3{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .foot-tag{
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+  }
+
+  .foot-contain{
+    display: flex;
+    flex-direction: column;
+  }
+
+  .foot-contain2{
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+  }
+
+  .contact2{
+    width: 300px;
+  }
+
+  .footer{
+    position: fixed;
+  }
+
+}
